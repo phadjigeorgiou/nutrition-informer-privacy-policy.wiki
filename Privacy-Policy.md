@@ -1,5 +1,5 @@
 
-Panayiotis Hadjigeorgiou built the Nutrition Informer app as an Ad Supported app. This SERVICE is provided by Panayiotis Hadjigeorgiou at no cost and is intended for use as is.
+Nutrition Informer App is an Ad Supported app. This SERVICE is provided by Nutrition Informer at no cost and is intended for use as is.
 
 This page is used to inform app visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
 
